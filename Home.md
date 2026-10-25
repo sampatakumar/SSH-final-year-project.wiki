@@ -143,12 +143,3 @@ Smart Skill Hub aims to make technical learning more structured, personalized, p
 
 Explore the repository for source code, development progress, and project updates.
 
----
-
-<p align="center">
-  <strong>Smart Skill Hub — Learn. Build. Improve. Succeed.</strong>
-</p>
-
-<p align="center">
-  © 2026 Smart Skill Hub
-</p>
